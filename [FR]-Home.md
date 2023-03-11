@@ -1,0 +1,5 @@
+Bienvenue sur le wiki de go-ecs, une bibliothèque open-source pour la gestion des entités dans les jeux vidéo. Go-ecs est une bibliothèque légère et facile à utiliser pour créer des systèmes de jeu en utilisant la méthode Entity-Component-System (ECS). Cette approche permet de séparer la logique de jeu en petits composants réutilisables appelés "composants" qui sont ensuite regroupés en "entités" et manipulés par des "systèmes".
+
+Sur ce wiki, vous trouverez des guides et des tutoriels pour vous aider à utiliser la bibliothèque, des exemples de code, des notes de version et des informations sur la licence. Nous encourageons tous les utilisateurs de go-ecs à contribuer à ce wiki en partageant leurs connaissances et leur expérience avec la bibliothèque.
+
+Si vous avez des questions ou des commentaires sur go-ecs, n'hésitez pas à les poser sur la page des problèmes GitHub ou sur la liste de diffusion. Nous espérons que vous trouverez ce wiki utile et que vous profiterez de l'utilisation de go-ecs pour vos projets de jeux vidéo.
