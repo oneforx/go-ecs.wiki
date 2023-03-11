@@ -1,0 +1,1 @@
+Thank you for using go-ecs! If you have any issues or feature requests, please open an issue on our [GitHub repository](https://github.com/oneforx/go-ecs/issues). You can also contribute to the project by submitting pull requests or helping to improve the documentation. Happy coding!
